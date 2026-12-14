@@ -32,18 +32,6 @@ Revenue is growing, but the business relies heavily on bringing in new customers
 - **São Paulo generates about one-third of total revenue**. Making it a good place to start testing a retention strategy
 - **Revenue reached R$15.74M, with an AOV of R$160.27**. Growth depends heavily on acquiring new customers
 
-The detailed findings, recommendations, and analysis limitations are explained in [`MEMO.md`](MEMO.md).
-
-## Dashboard
-
-**Performance Overview**: KPIs, monthly revenue trend, revenue by customer state, delivery status
-
-<img src="dashboard/1_customer_retention.png" alt="Executive Overview" width="800">
-
-**Customer Retention**: Cohort retention heatmap, customer purchase behavior
-
-<img src="dashboard/2_performance_overview.png" alt="Customer Retention" width="800">
-
 ## Tech stack
 
 - **Python (Google Colab):** Data cleaning and exploratory analysis
@@ -55,9 +43,9 @@ The detailed findings, recommendations, and analysis limitations are explained i
 
 ```text
 ecommerce-retention-analysis/
-├──           # Python cleaning & EDA
+├── ecommerce_cusomter_retention_and_revenue_analysis.ipynb         # Python cleaning & EDA
 ├── sql/               # PostgreSQL queries
-├── dashboard/         # Power BI file + screenshots
+├── png/        # Power BI dashboard screenshots
 ├── MEMO.md            # Business recommendation memo
 └── README.md
 ```
