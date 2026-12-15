@@ -1,12 +1,3 @@
-# Memo: We're Losing Almost Every Customer After Their First Order
-
-**To:** CEO
-
-**From:** Data Analytics
-
-**Date:** August 2026
-
-**Re:** What our order data says about customer retention
 
 ## The short version
 
